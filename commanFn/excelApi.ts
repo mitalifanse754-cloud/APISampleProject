@@ -81,7 +81,26 @@ export function buildUrl(
 
     const parameters: string[] = [];
     if (clean(action)) parameters.push(`action=${encodeURIComponent(clean(action))}`);
-    if (clean(queryParameter)) parameters.push(clean(queryParameter));
+    
+    ////-----------------------------Updated by Mitali- Start-----------------------------------////////////////
+   
+    //if (clean(queryParameter)) parameters.push(clean(queryParameter));
+    if (clean(queryParameter)) {
+            const encodedQueryParam = encodeURIComponent(clean(queryParameter));
+            const queryParam = clean(queryParameter);
+            if (queryParam.includes('=')) {
+                const pairs = queryParam.split('&').map(pair => {
+                    const [key, ...valueParts] = pair.split('=');
+                    const value = valueParts.join('=');
+                    return `${encodeURIComponent(key)}=${encodeURIComponent(value)}`;
+                });
+                parameters.push(pairs.join('&'));
+            } else {
+                parameters.push(encodedQueryParam);
+            }
+        }
+
+    ////----------------------------Updated by Mitali -End---------------------------///////////////////////
     if (clean(format)) parameters.push(`format=${encodeURIComponent(clean(format))}`);
 
     if (parameters.length === 0) return url;
@@ -135,6 +154,7 @@ export async function executeApi(row: ApiTestRow, url: string, authType: String,
                 headers: { Accept: '*/*' },
                 redirect: 'manual',
                 ...(agent ? { agent } : {}),
+                timeout: 15000,
             } as any);
             status = response.status;
             body = await response.text();

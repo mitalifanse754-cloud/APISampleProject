@@ -1,0 +1,13 @@
+{"version":10,"type":"context-options","origin":"library","browserName":"","playwrightVersion":"1.65.1","options":{},"platform":"win32","wallTime":1796791998918,"monotonicTime":7720.859,"sdkLanguage":"javascript","title":"excelApi.spec.ts:14 › Device API Tests › API Test - PANEL200SERVERMODE"}
+{"type":"before","callId":"wock@59","startTime":7722.467,"class":"APIRequestContext","method":"fetch","params":{"url":"http://191.168.11.159/device.cgi/panel-basic-config?action=set&name=Panel200_APItest-_.%2C()%3A%40!%24*%2B%2F%5C","method":"GET","failOnStatusCode":false,"maxRedirects":0,"timeout":15000}}
+{"type":"log","callId":"wock@59","time":7723.565,"message":"→ GET http://191.168.11.159/device.cgi/panel-basic-config?action=set&name=Panel200_APItest-_.%2C()%3A%40!%24*%2B%2F%5C"}
+{"type":"log","callId":"wock@59","time":7723.579,"message":"  user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"}
+{"type":"log","callId":"wock@59","time":7723.584,"message":"  accept: */*"}
+{"type":"log","callId":"wock@59","time":7723.587,"message":"  accept-encoding: gzip,deflate,br"}
+{"type":"log","callId":"wock@59","time":7723.591,"message":"  Authorization: Basic YWRtaW46MTIzNA=="}
+{"type":"log","callId":"wock@59","time":7759.121,"message":"← 200 OK"}
+{"type":"log","callId":"wock@59","time":7759.141,"message":"  date: Thu Jan  1 17:11:54 2009"}
+{"type":"log","callId":"wock@59","time":7759.147,"message":"  pragma: no-cache"}
+{"type":"log","callId":"wock@59","time":7759.151,"message":"  cache-control: no-cache"}
+{"type":"log","callId":"wock@59","time":7759.156,"message":"  content-type: text/html"}
+{"type":"after","callId":"wock@59","endTime":7759.859,"result":{"response":{"url":"http://191.168.11.159/device.cgi/panel-basic-config?action=set&name=Panel200_APItest-_.%2C()%3A%40!%24*%2B%2F%5C","status":200,"statusText":"OK","headers":[{"name":"Date","value":"Thu Jan  1 17:11:54 2009"},{"name":"Pragma","value":"no-cache"},{"name":"Cache-Control","value":"no-cache"},{"name":"Content-Type","value":"text/html"}],"serverAddr":{"ipAddress":"191.168.11.159","port":80},"timing":{"startTime":1796791998921,"domainLookupStart":-1,"domainLookupEnd":-1,"connectStart":0,"secureConnectionStart":-1,"connectEnd":1.1289999999999054,"requestStart":1.1289999999999054,"responseStart":35.60899999999947},"responseEndTiming":36.224999999999454,"fetchUid":"358d6c729e21d2477b1153065862cb90"}}}

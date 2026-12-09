@@ -9,7 +9,7 @@ export default defineConfig({
 
     // Allow one test to process a large Excel API test suite.
     // Individual HTTP requests still need their own timeout in excelApi.ts.
-    timeout: 30 * 60 * 1000,
+    timeout: 2 * 60 * 60 * 1000,
 
     reporter: [
         ['list'],

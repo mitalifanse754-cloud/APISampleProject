@@ -1,0 +1,13 @@
+{"version":10,"type":"context-options","origin":"library","browserName":"","playwrightVersion":"1.65.1","options":{},"platform":"win32","wallTime":1796792002493,"monotonicTime":11295.538,"sdkLanguage":"javascript","title":"excelApi.spec.ts:14 › Device API Tests › API Test - PANEL200SERVERMODE"}
+{"type":"before","callId":"wock@81","startTime":11297.957,"class":"APIRequestContext","method":"fetch","params":{"url":"http://191.168.11.159/device.cgi/panel-basic-config?action=set&Template-per-finger=1","method":"GET","failOnStatusCode":false,"maxRedirects":0,"timeout":15000}}
+{"type":"log","callId":"wock@81","time":11299.605,"message":"→ GET http://191.168.11.159/device.cgi/panel-basic-config?action=set&Template-per-finger=1"}
+{"type":"log","callId":"wock@81","time":11299.625,"message":"  user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"}
+{"type":"log","callId":"wock@81","time":11299.63,"message":"  accept: */*"}
+{"type":"log","callId":"wock@81","time":11299.633,"message":"  accept-encoding: gzip,deflate,br"}
+{"type":"log","callId":"wock@81","time":11299.637,"message":"  Authorization: Basic YWRtaW46MTIzNA=="}
+{"type":"log","callId":"wock@81","time":11360.558,"message":"← 200 OK"}
+{"type":"log","callId":"wock@81","time":11360.574,"message":"  date: Thu Jan  1 17:11:58 2009"}
+{"type":"log","callId":"wock@81","time":11360.58,"message":"  pragma: no-cache"}
+{"type":"log","callId":"wock@81","time":11360.583,"message":"  cache-control: no-cache"}
+{"type":"log","callId":"wock@81","time":11360.586,"message":"  content-type: text/html"}
+{"type":"after","callId":"wock@81","endTime":11361.504,"result":{"response":{"url":"http://191.168.11.159/device.cgi/panel-basic-config?action=set&Template-per-finger=1","status":200,"statusText":"OK","headers":[{"name":"Date","value":"Thu Jan  1 17:11:58 2009"},{"name":"Pragma","value":"no-cache"},{"name":"Cache-Control","value":"no-cache"},{"name":"Content-Type","value":"text/html"}],"serverAddr":{"ipAddress":"191.168.11.159","port":80},"timing":{"startTime":1796792002496,"domainLookupStart":-1,"domainLookupEnd":-1,"connectStart":0,"secureConnectionStart":-1,"connectEnd":6.977000000000771,"requestStart":6.977000000000771,"responseStart":62.111000000000786},"responseEndTiming":62.65799999999945,"fetchUid":"b3a1e3205b0a720856907f804b3c5a15"}}}

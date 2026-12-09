@@ -1,0 +1,2 @@
+{"version":10,"type":"context-options","origin":"library","browserName":"","playwrightVersion":"1.65.1","options":{},"platform":"win32","wallTime":1796792007688,"monotonicTime":16491.121,"sdkLanguage":"javascript","title":"excelApi.spec.ts:14 › Device API Tests › API Test - PANEL200SERVERMODE"}
+{"type":"before","callId":"wock@114","startTime":16495.112,"class":"APIRequestContext","method":"fetch","params":{"url":"http://191.168.11.159/device.cgi/panel-basic-config?action=get&template-per-finger","method":"GET","failOnStatusCode":false,"maxRedirects":0,"timeout":15000}}

@@ -1,0 +1,13 @@
+{"version":10,"type":"context-options","origin":"library","browserName":"","playwrightVersion":"1.65.1","options":{},"platform":"win32","wallTime":1796791997146,"monotonicTime":5948.643,"sdkLanguage":"javascript","title":"excelApi.spec.ts:14 › Device API Tests › API Test - PANEL200SERVERMODE"}
+{"type":"before","callId":"wock@48","startTime":5950.822,"class":"APIRequestContext","method":"fetch","params":{"url":"http://191.168.11.159/device.cgi/panel-basic-config?action=get","method":"GET","failOnStatusCode":false,"maxRedirects":0,"timeout":15000}}
+{"type":"log","callId":"wock@48","time":5951.888,"message":"→ GET http://191.168.11.159/device.cgi/panel-basic-config?action=get"}
+{"type":"log","callId":"wock@48","time":5951.914,"message":"  user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"}
+{"type":"log","callId":"wock@48","time":5951.92,"message":"  accept: */*"}
+{"type":"log","callId":"wock@48","time":5951.925,"message":"  accept-encoding: gzip,deflate,br"}
+{"type":"log","callId":"wock@48","time":5951.93,"message":"  Authorization: Basic YWRtaW46MTIzNA=="}
+{"type":"log","callId":"wock@48","time":5982.684,"message":"← 200 OK"}
+{"type":"log","callId":"wock@48","time":5982.706,"message":"  date: Thu Jan  1 17:11:51 2009"}
+{"type":"log","callId":"wock@48","time":5982.714,"message":"  pragma: no-cache"}
+{"type":"log","callId":"wock@48","time":5982.72,"message":"  cache-control: no-cache"}
+{"type":"log","callId":"wock@48","time":5982.725,"message":"  content-type: text/html"}
+{"type":"after","callId":"wock@48","endTime":5983.869,"result":{"response":{"url":"http://191.168.11.159/device.cgi/panel-basic-config?action=get","status":200,"statusText":"OK","headers":[{"name":"Date","value":"Thu Jan  1 17:11:51 2009"},{"name":"Pragma","value":"no-cache"},{"name":"Cache-Control","value":"no-cache"},{"name":"Content-Type","value":"text/html"}],"serverAddr":{"ipAddress":"191.168.11.159","port":80},"timing":{"startTime":1796791997149,"domainLookupStart":-1,"domainLookupEnd":-1,"connectStart":0,"secureConnectionStart":-1,"connectEnd":1.6310000000003129,"requestStart":1.6310000000003129,"responseStart":31.155000000000655},"responseEndTiming":31.738000000000284,"fetchUid":"74a5143b29155c2e098fc03f470c98aa"}}}

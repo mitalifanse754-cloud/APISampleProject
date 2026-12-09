@@ -1,0 +1,13 @@
+{"version":10,"type":"context-options","origin":"library","browserName":"","playwrightVersion":"1.65.1","options":{},"platform":"win32","wallTime":1796792004146,"monotonicTime":12948.614,"sdkLanguage":"javascript","title":"excelApi.spec.ts:14 › Device API Tests › API Test - PANEL200SERVERMODE"}
+{"type":"before","callId":"wock@92","startTime":12950.197,"class":"APIRequestContext","method":"fetch","params":{"url":"http://191.168.11.159/device.cgi/panel-basic-config?action=get&template-per-finger","method":"GET","failOnStatusCode":false,"maxRedirects":0,"timeout":15000}}
+{"type":"log","callId":"wock@92","time":12950.739,"message":"→ GET http://191.168.11.159/device.cgi/panel-basic-config?action=get&template-per-finger"}
+{"type":"log","callId":"wock@92","time":12950.75,"message":"  user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"}
+{"type":"log","callId":"wock@92","time":12950.754,"message":"  accept: */*"}
+{"type":"log","callId":"wock@92","time":12950.757,"message":"  accept-encoding: gzip,deflate,br"}
+{"type":"log","callId":"wock@92","time":12950.759,"message":"  Authorization: Basic YWRtaW46MTIzNA=="}
+{"type":"log","callId":"wock@92","time":12981.61,"message":"← 200 OK"}
+{"type":"log","callId":"wock@92","time":12981.626,"message":"  date: Thu Jan  1 17:11:59 2009"}
+{"type":"log","callId":"wock@92","time":12981.632,"message":"  pragma: no-cache"}
+{"type":"log","callId":"wock@92","time":12981.635,"message":"  cache-control: no-cache"}
+{"type":"log","callId":"wock@92","time":12981.638,"message":"  content-type: text/html"}
+{"type":"after","callId":"wock@92","endTime":12982.306,"result":{"response":{"url":"http://191.168.11.159/device.cgi/panel-basic-config?action=get&template-per-finger","status":200,"statusText":"OK","headers":[{"name":"Date","value":"Thu Jan  1 17:11:59 2009"},{"name":"Pragma","value":"no-cache"},{"name":"Cache-Control","value":"no-cache"},{"name":"Content-Type","value":"text/html"}],"serverAddr":{"ipAddress":"191.168.11.159","port":80},"timing":{"startTime":1796792004148,"domainLookupStart":-1,"domainLookupEnd":-1,"connectStart":0,"secureConnectionStart":-1,"connectEnd":3.0489999999990687,"requestStart":3.0489999999990687,"responseStart":30.997999999999593},"responseEndTiming":31.56500000000051,"fetchUid":"cbb62bcffdf71c3fa9ac28ff1b5f6df0"}}}
